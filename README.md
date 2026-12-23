@@ -2,6 +2,8 @@
 
 # 🤖 Copilot OpenAI API
 
+# ARCHIVED: I'm deprecating this repo in favor of [magpie](https://github.com/yetone/magpie), which natively supports GitHub Copilot sign-in and exposes a local OpenAI-compatible gateway out of the box.
+
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-modern-green.svg)](https://fastapi.tiangolo.com/)
 [![Docker](https://img.shields.io/badge/docker-ready-blue.svg)](https://www.docker.com/)
